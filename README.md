@@ -1,15 +1,27 @@
-# Applaz
+# Called to Code
 
-A minimal, responsive landing page and Applaz Fund page, using peach and lavender styling.
+Course website for https://calledtocode.com, with Stripe-hosted checkout and an interactive prompt builder.
 
-## Preview
+## Vercel
 
-Run `python3 -m http.server 4173 --directory dist`, then open http://localhost:4173.
+Import `constancebc/calledtocode`. The Git repository root contains `vercel.json`; use that root as the Vercel Root Directory (the local checkout folder is named `applaz`). Framework: Other. Output Directory: `dist`. No dependency installation or build step is required.
 
-## Deploy
+Add `calledtocode.com` and `www.calledtocode.com` in the Vercel project domain settings, apply the DNS records Vercel supplies, and redirect www to the apex domain.
 
-Publish `dist/` with any static web host. There is no build step or dependency installation.
+- `/`: Called to Code homepage and $97 enrollment links.
+- `/prompt-builder`: public prompt builder; drafts stay in the visitor’s browser.
+- `/calledtocode/classroom`: password-protected classroom.
+- `/calledtocode` and `/fund`: permanent redirects to `/`.
+- `/prototype-builder`: permanent redirect to `/prompt-builder`.
 
-The Fund map illustrates potential notebook donation locations. Its markers are not donation records.
+## Checkout
 
-Map outlines are derived from the public-domain Natural Earth data distributed by datasets/geo-countries.
+Both enrollment links open https://buy.stripe.com/4gM7sL6Ci8lF3h6bwQ97G00 directly, including without JavaScript. No Stripe secret keys are needed for Payment Links.
+
+The existing link loaded a $97 checkout during verification. In Stripe, update the product name from “Applaz Coding Program” to “Called to Code”, review the merchant display name “Frend Of”, and replace the old `theapplaz.com/calledtocode#terms-and-conditions` terms URL with a valid hosted policy before launch. The site footer terms were removed as requested. Review the Payment Link’s after-payment confirmation/redirect and receipt settings in Stripe.
+
+Payment does not automatically grant classroom access: the existing course uses a shared password supplied separately after purchase. No payment was submitted during verification.
+
+## Local checks
+
+Run `python3 -m http.server 4173 --directory dist` for a static preview (Vercel rewrites and the classroom function require Vercel). Run `node scripts/build-prototype-page.cjs` after editing `private/prototype-builder.cjs`. Run `node scripts/test-course.cjs` for classroom access checks.

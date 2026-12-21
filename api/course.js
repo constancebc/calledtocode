@@ -32,7 +32,7 @@ module.exports = async function handler(req,res) {
  const loginPage=(message='')=>login(message,csrf);
  const redirect=()=>{res.statusCode=303;res.setHeader('Location',PATH);res.end();};
  if(req.method==='POST'){
-  const origin=req.headers.origin;const allowedOrigins=['https://'+req.headers.host,'https://www.theapplaz.com','https://theapplaz.com'];
+  const origin=req.headers.origin;const allowedOrigins=['https://'+req.headers.host,'https://www.calledtocode.com','https://calledtocode.com'];
   if(origin&&origin!=='null'&&!allowedOrigins.includes(origin))return send(403,loginPage('Please open the classroom directly and try again.'));
   let body=req.body;
   if(body==null){let text='';for await(const part of req){text+=part;if(text.length>2048)return send(413,loginPage('Please try again.'));}body=text;}

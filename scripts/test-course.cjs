@@ -39,7 +39,7 @@ async function request(options={}){
  const download=await request({url:'/calledtocode/classroom?download=workbook',headers});assert.match(download.headers['content-disposition'],/attachment/);assert.match(download.body,/Module 5/);
  const missing=await request({url:'/calledtocode/classroom?lesson=not-real',headers});assert.equal(missing.statusCode,404);
  const logout=await request({method:'POST',body:{action:'logout'},headers:{...headers,origin:'https://example.test'}});assert.match(logout.headers['set-cookie'],/Max-Age=0/);
- assert.ok(!fs.readFileSync('dist/index.html','utf8').includes('/classroom'));assert.ok(!fs.readFileSync('dist/calledtocode.html','utf8').includes('/classroom'));
+ assert.ok(!fs.readFileSync('dist/index.html','utf8').includes('/classroom'));
  assert.ok(!fs.existsSync('dist/private'));assert.ok(!fs.existsSync('dist/calledtocode/classroom.html'));
  console.log('Passed: guest/direct access blocked, wrong passwords, cross-origin login, valid login, signed-in access to all 15 lessons, script syntax, workbook, missing lesson, logout, and no public classroom listing.');
 })().catch(e=>{console.error(e);process.exit(1);});
