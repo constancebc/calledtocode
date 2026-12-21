@@ -4,6 +4,8 @@ Course website for https://calledtocode.com, with Stripe-hosted checkout and an 
 
 ## Vercel
 
+Git-triggered deployments are enabled only for `main`. Set the Vercel Production Branch to `main` as well.
+
 Import `constancebc/calledtocode`. The Git repository root contains `vercel.json`; use that root as the Vercel Root Directory (the local checkout folder is named `applaz`). Framework: Other. Output Directory: `dist`. No dependency installation or build step is required.
 
 Add `calledtocode.com` and `www.calledtocode.com` in the Vercel project domain settings, apply the DNS records Vercel supplies, and redirect www to the apex domain.

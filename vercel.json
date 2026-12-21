@@ -31,5 +31,11 @@
       "destination": "/prompt-builder",
       "permanent": true
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "*": false,
+      "main": true
+    }
+  }
 }
