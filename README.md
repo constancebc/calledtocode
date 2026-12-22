@@ -10,7 +10,7 @@ Import `constancebc/calledtocode`. The Git repository root contains `vercel.json
 
 Add `calledtocode.com` and `www.calledtocode.com` in the Vercel project domain settings, apply the DNS records Vercel supplies, and redirect www to the apex domain.
 
-- `/`: Called to Code homepage and $97 enrollment links.
+- `/`: Called to Code homepage with a $249.99 USD program price and enrollment links.
 - `/prompt-builder`: public prompt builder; drafts stay in the visitor’s browser.
 - `/calledtocode/classroom`: password-protected classroom.
 - `/calledtocode` and `/fund`: permanent redirects to `/`.
@@ -20,7 +20,7 @@ Add `calledtocode.com` and `www.calledtocode.com` in the Vercel project domain s
 
 Both enrollment links open https://buy.stripe.com/4gM7sL6Ci8lF3h6bwQ97G00 directly, including without JavaScript. No Stripe secret keys are needed for Payment Links.
 
-The existing link loaded a $97 checkout during verification. In Stripe, update the product name from “Applaz Coding Program” to “Called to Code”, review the merchant display name “Frend Of”, and replace the old `theapplaz.com/calledtocode#terms-and-conditions` terms URL with a valid hosted policy before launch. The site footer terms were removed as requested. Review the Payment Link’s after-payment confirmation/redirect and receipt settings in Stripe.
+The website price is $249.99 USD. The existing Stripe link previously loaded a $97 checkout; update its price in Stripe to $249.99 USD to match the website. In Stripe, update the product name from “Applaz Coding Program” to “Called to Code”, review the merchant display name “Frend Of”, and replace the old `theapplaz.com/calledtocode#terms-and-conditions` terms URL with a valid hosted policy before launch. The site footer terms were removed as requested. Review the Payment Link’s after-payment confirmation/redirect and receipt settings in Stripe.
 
 Payment does not automatically grant classroom access: the existing course uses a shared password supplied separately after purchase. No payment was submitted during verification.
 
