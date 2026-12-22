@@ -1,6 +1,6 @@
 # Called to Code
 
-Course website for https://calledtocode.com, with Stripe-hosted checkout and an interactive prompt builder.
+Course website for https://calledtocode.com, with Stan Store checkout and an interactive prompt builder.
 
 ## Vercel
 
@@ -18,11 +18,9 @@ Add `calledtocode.com` and `www.calledtocode.com` in the Vercel project domain s
 
 ## Checkout
 
-Both enrollment links open https://buy.stripe.com/4gM7sL6Ci8lF3h6bwQ97G00 directly, including without JavaScript. No Stripe secret keys are needed for Payment Links.
+Both enrollment buttons open https://stan.store/Artwithconstance/p/called-to-code-program-ril2hy7w directly, including without JavaScript. The website displays $249.99 USD; manage checkout pricing and fulfillment in Stan Store.
 
-The website price is $249.99 USD. The existing Stripe link previously loaded a $97 checkout; update its price in Stripe to $249.99 USD to match the website. In Stripe, update the product name from “Applaz Coding Program” to “Called to Code”, review the merchant display name “Frend Of”, and replace the old `theapplaz.com/calledtocode#terms-and-conditions` terms URL with a valid hosted policy before launch. The site footer terms were removed as requested. Review the Payment Link’s after-payment confirmation/redirect and receipt settings in Stripe.
-
-Payment does not automatically grant classroom access: the existing course uses a shared password supplied separately after purchase. No payment was submitted during verification.
+The classroom currently uses a shared password supplied separately after purchase.
 
 ## Local checks
 
