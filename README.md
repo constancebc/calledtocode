@@ -18,7 +18,7 @@ Add `calledtocode.com` and `www.calledtocode.com` in the Vercel project domain s
 
 ## Checkout
 
-Both enrollment buttons open https://stan.store/Artwithconstance/p/called-to-code-program-ril2hy7w directly, including without JavaScript. The website displays $249.99 USD; manage checkout pricing and fulfillment in Stan Store.
+Both enrollment buttons open https://stan.store/calledtocode/p/called-to-code-program-ril2hy7w directly, including without JavaScript. The website displays $249.99 USD; manage checkout pricing and fulfillment in Stan Store.
 
 The classroom currently uses a shared password supplied separately after purchase.
 
